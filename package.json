@@ -1,0 +1,63 @@
+{
+  "name": "studyai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Production-ready StudyAI React + Vite study assistant with Supabase authentication, authenticated Gemini API routes, server-side plan limits, document analysis, and PDF study tools.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "models": "node scripts/list_models.mjs",
+    "preview": "vite preview",
+    "server": "node server/index.mjs",
+    "dev:full": "node server/index.mjs & vite"
+  },
+  "keywords": [
+    "studyai",
+    "education",
+    "ai",
+    "react",
+    "vite",
+    "generative-ai",
+    "study assistant",
+    "cbse",
+    "jee",
+    "neet",
+    "cuet",
+    "upsc",
+    "supabase",
+    "razorpay",
+    "stripe",
+    "teacher-tools",
+    "saas"
+  ],
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@supabase/supabase-js": "^2.108.2",
+    "@tailwindcss/vite": "^4.3.0",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "react-markdown": "^10.1.0",
+    "tailwindcss": "^4.3.0",
+    "remark-math": "^6.0.0",
+    "rehype-katex": "^7.0.1",
+    "katex": "^0.16.25"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^10.3.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.6.0",
+    "vite": "^8.0.12"
+  },
+  "packageManager": "npm@10.9.2"
+}
